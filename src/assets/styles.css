@@ -1,0 +1,28 @@
+:root{--bg:#f3f6f4;--card:#fff;--ink:#14231d;--line:#cfdad4;--accent:#14624a;color-scheme:light}
+:root.dark{--bg:#0f1a16;--card:#182720;--ink:#e8f0ec;--line:#31473d;--accent:#2f8f6e;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+a{color:inherit}
+header{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1rem 4vw;background:var(--card);border-bottom:3px solid var(--accent)}
+nav,.row,form{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.logo{font:700 1.6rem Georgia,serif;text-decoration:none}
+main{max-width:1150px;margin:auto;padding:1.5rem 4vw}
+button,.button,input,select{font:inherit;padding:.45rem .8rem;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button,.button{background:var(--accent);border-color:var(--accent);color:#fff;cursor:pointer;text-decoration:none}
+button.ghost,button.thumb{background:transparent;color:var(--ink);border-color:var(--line)}
+button:disabled{opacity:.4;cursor:default}
+.hero{padding:2rem 0;border-bottom:1px solid var(--line)}
+.hero h1{font:700 clamp(2rem,6vw,3.6rem)/1.1 Georgia,serif;max-width:16ch;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;margin-top:1rem}
+.card{display:flex;flex-direction:column;gap:.3rem;padding:1rem;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.card img{width:100%;aspect-ratio:1;object-fit:contain}
+.card h3{margin:.3rem 0;font-size:1rem}
+.card .row{margin-top:auto}
+.pager{justify-content:center;margin-top:1.5rem}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.main-img{width:100%;aspect-ratio:1;object-fit:contain;background:var(--card)}
+.thumb img{width:60px;height:60px;object-fit:contain}
+.thumb[aria-pressed=true]{border:2px solid var(--accent)}
+.line{display:grid;grid-template-columns:80px 1fr auto;gap:1rem;align-items:center;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.line img{width:80px}
+@media(max-width:650px){.details{grid-template-columns:1fr}.line{grid-template-columns:60px 1fr}.line img{width:60px}.line .row{grid-column:1/-1}}
